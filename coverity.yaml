@@ -1,3 +1,0 @@
-capture:
-  files:
-    exclude-regex: '(^|[/\\])(?i:test|__tests__|spec)[/\\]'
